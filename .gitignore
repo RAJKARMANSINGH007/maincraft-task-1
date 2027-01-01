@@ -1,0 +1,18 @@
+.env
+.aws/
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
+credentials
+
+# Editor files
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
